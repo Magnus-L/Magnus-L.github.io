@@ -41,6 +41,9 @@ writing:
 
 media:
   - {year: 2026, outlet: "Svenska Dagbladet", desc: "Choosing an education when AI removes entry-level jobs", href: "https://www.svd.se/a/OgoLmO/man-kan-nog-kanna-sig-lite-cheated-by-society"}
+  - {year: 2026, outlet: "Nerikes Allehanda and 10 other newspapers", desc: "Column: AI does not make work disappear, it moves it"}
+  - {year: 2026, outlet: "Göteborgs-Posten, Svenska Dagbladet, Börskollen and others", desc: "AI is changing working life (11 outlets)"}
+  - {year: 2026, outlet: "German regional press and World Today Journal", desc: "AI and job security for Swedish graduates (16 German outlets, incl. Hannoversche Allgemeine)"}
   - {year: 2026, outlet: "Svenska Dagbladet", desc: "AI creates new jobs: the occupations growing in the future labour market", href: "https://www.svd.se/a/kv6Jwj/ai-skapar-nya-jobb-har-ar-yrkena-som-vaxer-pa-framtidens-arbetsmarknad"}
   - {year: 2026, outlet: "Sveriges Radio", desc: "P1 God Morgon Världen (AI and jobs; students choosing vocational tracks)", href: "https://www.sverigesradio.se/artikel/student-2026-ai-forandrar-jobben-fler-valjer-yrkesutbildning"}
   - {year: 2026, outlet: "Snacka om AI (podcast)", desc: "Interview: should we fear AI?", href: "https://podcasters.spotify.com/pod/show/snacka-om-ai/episodes/Del-2--Br-vi-vara-rdda-fr-AI--En-AI-forskare-svarar-e3kb3u7"}
