@@ -40,6 +40,7 @@ writing:
   - {year: 2005, title: "Climate and Trade Rules: Harmony or Conflict?", outlet: "National Board of Trade", href: "https://www.kommers.se/Documents/dokumentarkiv/publikationer/2004/rapporter/report-climate-and-trade-rules.pdf"}
 
 media:
+  - {year: 2026, outlet: "Svenska Dagbladet", desc: "The jobs most affected by AI: Stockholm Chamber of Commerce report built on the lab's DAIOE measure", href: "https://www.svd.se/a/3B9gov/jobben-som-paverkas-mest-av-ai-hogavlonade-yrken-mest-utsatta"}
   - {year: 2026, outlet: "Svenska Dagbladet", desc: "Choosing an education when AI removes entry-level jobs", href: "https://www.svd.se/a/OgoLmO/man-kan-nog-kanna-sig-lite-cheated-by-society"}
   - {year: 2026, outlet: "TT News Agency (via TV4 and others)", desc: "AI has not taken the jobs, yet", href: "https://www.tv4.se/artikel/tt-261107-aijobb1-e06e382a/ai-har-inte-snott-jobben-an-sa-lange"}
   - {year: 2026, outlet: "Nerikes Allehanda and 10 other newspapers", desc: "Column: AI does not make work disappear, it moves it"}
