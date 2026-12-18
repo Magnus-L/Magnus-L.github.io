@@ -112,7 +112,7 @@ working:
       - {label: "IZA DP 18267", url: "https://www.iza.org/publications/dp/18267/the-effects-of-artificial-intelligence-on-jobs-evidence-from-an-ai-subsidy-program"}
       - {label: "GLO DP 1692", url: "https://ideas.repec.org/p/zbw/glodps/1692.html"}
     abstract: "Artificial intelligence (AI) is expected to reshape labor markets, yet causal evidence remains scarce. We exploit a novel Swedish subsidy program that encouraged small and mid-sized firms to adopt AI. Using a synthetic difference-in-differences design comparing awarded and non-awarded firms, we find that AI subsidies led to a sustained increase in job postings over five years, but with no statistically detectable change in employment. This pattern reflects hiring signals concentrated in AI occupations and white-collar roles. Our findings align with task-based models of automation, in which AI adoption reconfigures work and spurs demand for new skills, but hiring frictions and the need for complementary investments delay workforce expansion"
-  - title: "Same Storm, Different Boats: Generative AI and the Age Gradient Within Firms"
+  - title: "Same Storm, Different Boats: Generative AI and the Age Gradient in Hiring"
     authors: "Lodefalk, M., Löthman, L., Koch, M. & E. Engberg"
     year: 2026
     venue: "Resubmitted to Economics Letters"
